@@ -45,12 +45,13 @@ int main() {
             }
             std::cout << "One root: x = " << x << '\n';
         } else {
-            double sqrt_d = std::sqrt(discriminant);
-            double x1 = (-b - sqrt_d) / (2.0 * a);
-            double x2 = (-b + sqrt_d) / (2.0 * a);
+            double sqrtD = std::sqrt(discriminant);
+            double x1 = (-b - sqrtD) / (2.0 * a);
+            double x2 = (-b + sqrtD) / (2.0 * a);
             std::cout << "Two roots: x1 = " << x1 << ", x2 = " << x2 << '\n';
         }
     }
 
     return 0;
 }
+

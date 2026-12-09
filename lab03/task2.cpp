@@ -14,8 +14,8 @@ int main() {
     std::cin >> x >> y >> z;
 
     double hyp = std::hypot(x, y);
-    double log_term = z * std::log(x + y);
-    double s = hyp - log_term;
+    double logTerm = z * std::log(x + y);
+    double s = hyp - logTerm;
 
     std::cout << std::fixed << std::setprecision(4);
     std::cout << "x = " << x << ", y = " << y << ", z = " << z << '\n';
@@ -23,3 +23,4 @@ int main() {
 
     return 0;
 }
+

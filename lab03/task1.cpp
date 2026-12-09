@@ -15,9 +15,9 @@ int main() {
 
     double p = (a + b + c) / 2.0;
     double area = std::sqrt(p * (p - a) * (p - b) * (p - c));
-    double r_in = area / p;
-    double r_out = (a * b * c) / (4.0 * area);
-    double height_a = (2.0 * area) / a;
+    double rIn = area / p;
+    double rOut = (a * b * c) / (4.0 * area);
+    double heightA = (2.0 * area) / a;
 
     std::cout << std::fixed << std::setprecision(2);
     std::cout << "+------------+----------+\n";
@@ -25,10 +25,11 @@ int main() {
     std::cout << "+------------+----------+\n";
     std::cout << "| p          | " << std::setw(8) << p << " |\n";
     std::cout << "| S          | " << std::setw(8) << area << " |\n";
-    std::cout << "| r          | " << std::setw(8) << r_in << " |\n";
-    std::cout << "| R          | " << std::setw(8) << r_out << " |\n";
-    std::cout << "| h_a        | " << std::setw(8) << height_a << " |\n";
+    std::cout << "| r          | " << std::setw(8) << rIn << " |\n";
+    std::cout << "| R          | " << std::setw(8) << rOut << " |\n";
+    std::cout << "| h_a        | " << std::setw(8) << heightA << " |\n";
     std::cout << "+------------+----------+\n";
 
     return 0;
 }
+
